@@ -32,7 +32,7 @@ if st.button("Ambil Nomor Antrean"):
         data = {
             "nomor": st.session_state.nomor,
             "nama": nama.strip()
-        }
+        }   
         st.session_state.antrean.append(data)
         st.success(
             f"Nomor antrean A{st.session_state.nomor:03d} berhasil diambil!"
